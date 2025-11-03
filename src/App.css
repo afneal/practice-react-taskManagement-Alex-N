@@ -1,0 +1,49 @@
+
+a:hover {
+  color: green;
+}
+
+a {
+  padding: 40px;
+  margin-top: 20px;
+}
+
+#tasks {
+  margin: auto;
+  padding: 10px;
+  
+  
+}
+
+#root {
+  text-align: center;
+  margin: 20px auto;
+  margin-top: 40px;
+  max-width: 600px;
+  border: 1px solid black;
+  box-shadow: 3px 3px 9px rgba(0,0,0,0.3);
+  background-color: white;
+  padding: 20px
+  
+  
+}
+
+.taskContainer {
+  
+  width: 50%;
+  text-align: center;
+  margin: 40px auto;
+  
+}
+
+body {
+  background-color: lightgray;
+  color: black;
+}
+
+.taskList {
+  list-style-position: inside;
+  text-align: left;
+  margin: 0 auto;
+  
+}
